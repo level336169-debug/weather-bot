@@ -10,21 +10,27 @@
 
 ## Установка
 
-1. Клонируйте репозиторий:
+### Вариант 1: Docker (рекомендуется)
+
+```bash
+# 1. Клонируйте репозиторий
+git clone https://github.com/level336169-debug/weather-bot.git
+cd weather-bot
+
+# 2. Создайте .env файл
+cp .env.example .env
+# Отредактируйте .env и вставьте токен бота
+
+# 3. Запустите
+docker-compose up -d
+```
+
+### Вариант 2: Локально
+
 ```bash
 git clone https://github.com/level336169-debug/weather-bot.git
 cd weather-bot
-```
-
-2. Установите зависимости:
-```bash
 pip install -r requirements.txt
-```
-
-3. Создайте бота через @BotFather и получите токен
-
-4. Запустите бота:
-```bash
 export TELEGRAM_BOT_TOKEN="ВАШ_ТОКЕН"
 python bot.py
 ```
@@ -45,3 +51,9 @@ python bot.py
       Ветер: 10 км/ч
       Состояние: Облачно
 ```
+
+## Docker
+
+- `docker-compose up -d` — запуск
+- `docker-compose logs -f` — логи
+- `docker-compose down` — остановка
